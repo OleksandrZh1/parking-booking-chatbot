@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.env
+confirmed_bookings.txt
+data/faiss_index/
